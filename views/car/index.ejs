@@ -1,0 +1,10 @@
+<%- include("../partials/navbar") %>
+<h2>All Cars</h2>
+<a href="/car/new">Add Car</a>
+<ul>
+<% cars.forEach(c => { %>
+<li>
+<a href="/car/<%= c._id %>"><%= c.carName %></a>
+</li>
+<% }) %>
+</ul>

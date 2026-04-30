@@ -1,0 +1,15 @@
+<%- include("../partials/navbar") %>
+<h2>Register</h2>
+<form action="/register" method="POST">
+<label>Username</label>
+<input type="text" name="username" required>
+<label>Password</label>
+<input type="password" name="password" required>
+<label>Licence</label>
+<input type="text" name="licence" required>
+<label>Age</label>
+<input type="number" name="age" required>
+<label>Owner</label>
+<input type="text" name="owner">
+<button>Register</button>
+</form>

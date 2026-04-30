@@ -1,0 +1,11 @@
+<%- include("../partials/navbar") %>
+<h2>Edit Car</h2>
+<form action="/car/<%= car._id %>/edit" method="POST">
+<label>Car Name</label>
+<input type="text" value="<%= car.carName %>" disabled>
+<label>Price</label>
+<input type="number" name="price" value="<%= car.price %>">
+<label>Seater</label>
+<input type="number" name="seater" value="<%= car.seater %>">
+<button>Update</button>
+</form>
